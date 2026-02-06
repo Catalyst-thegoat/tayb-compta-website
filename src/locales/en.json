@@ -1,0 +1,355 @@
+{
+  "nav": {
+    "services": "Services",
+    "create": "Create",
+    "pricing": "Pricing",
+    "cities": "Cities",
+    "contact": "Contact",
+    "login": "Login",
+    "register_company": "Create my company",
+    "my_space": "My Space",
+    "logout": "Logout",
+    "admin_dashboard": "Admin Dashboard"
+  },
+  "hero": {
+    "expert_accountant": "Expert Accountant in Morocco",
+    "headline": "Create your company in Morocco.",
+    "subheadline": "Online accounting, tailored advice, and remote support for Moroccan and foreign entrepreneurs.",
+    "start_registration": "Start my registration",
+    "discover_services": "Discover our services",
+    "start_today": "Start today",
+    "experience": "+20 years experience",
+    "cities_count": "5 cities",
+    "online_100": "100% online"
+  },
+  "services": {
+    "title": "Everything you need to start and manage your company",
+    "subtitle": "Complete and personalized solutions for every step of your entrepreneurial journey.",
+    "badge": "Our Services",
+    "view_packages": "View packages",
+    "items": {
+      "creation": {
+        "title": "Company Creation",
+        "description": "LLC, SAS, Sole Proprietorship, and more. We handle all administrative procedures."
+      },
+      "accounting": {
+        "title": "Accounting",
+        "description": "Bookkeeping, tax returns, monthly and annual reporting."
+      },
+      "virtual_office": {
+        "title": "Virtual Office",
+        "description": "Prestigious business address + mail reception and management."
+      },
+      "advisory": {
+        "title": "Advisory & Taxation",
+        "description": "Tax optimization and compliance with Moroccan legislation."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Transparent Pricing",
+    "subtitle": "Clear prices with no surprises. Choose the plan that fits your needs.",
+    "badge": "Our Plans",
+    "popular": "Most Popular",
+    "per_year": "per year",
+    "currency": "MAD",
+    "note": "All prices are in Moroccan Dirhams (MAD) and exclude VAT. Official registration fees are extra.",
+    "starter": {
+      "name": "Starter",
+      "description": "For entrepreneurs just starting out",
+      "cta": "Choose Starter",
+      "features": [
+        "Company Creation (LLC, SAS)",
+        "Name Reservation",
+        "Legal Documents",
+        "Trade Registry Registration",
+        "Deposit Certificate",
+        "Email Support"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "description": "For growing companies",
+      "cta": "Choose Pro",
+      "features": [
+        "Everything in Starter",
+        "Full Bookkeeping",
+        "Tax Returns (VAT, IS)",
+        "Annual Balance Sheet",
+        "Virtual Office 6 months",
+        "Priority Support",
+        "Online Dashboard"
+      ]
+    },
+    "scale": {
+      "name": "Scale",
+      "description": "For established companies",
+      "cta": "Choose Scale",
+      "features": [
+        "Everything in Pro",
+        "Personalized Tax Advice",
+        "Tax Optimization",
+        "Virtual Office 1 year",
+        "Professional Website",
+        "AI Integration (cortex-v)",
+        "Dedicated Support",
+        "Direct Messaging"
+      ]
+    }
+  },
+  "cities": {
+    "title": "Open your company in major Moroccan cities",
+    "subtitle": "We handle procedures with local authorities in all major cities of the kingdom.",
+    "badge": "Our Cities",
+    "casablanca": {
+      "name": "Casablanca",
+      "description": "Economic Capital"
+    },
+    "rabat": {
+      "name": "Rabat",
+      "description": "Administrative Capital"
+    },
+    "marrakech": {
+      "name": "Marrakech",
+      "description": "Imperial City"
+    },
+    "tangier": {
+      "name": "Tangier",
+      "description": "Gateway to Africa"
+    },
+    "essaouira": {
+      "name": "Essaouira",
+      "description": "Pearl of the Atlantic"
+    }
+  },
+  "contact": {
+    "title": "Let's talk about your project",
+    "subtitle": "Ready to create your company? Contact us for a free initial consultation.",
+    "badge": "Contact",
+    "form": {
+      "name": "Full Name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "submit": "Send",
+      "success_title": "Message Sent!",
+      "success_message": "We will reply to you as soon as possible.",
+      "placeholder_name": "Your name",
+      "placeholder_email": "your@email.com",
+      "placeholder_phone": "+212 6XX-XXXXXX",
+      "placeholder_message": "Describe your project..."
+    },
+    "info": {
+      "title": "Contact Info",
+      "email": "Email",
+      "phone": "Phone",
+      "hours": "Hours",
+      "hours_days": "Monday - Friday",
+      "offices": "Offices"
+    }
+  },
+  "why": {
+    "badge": "Why Us",
+    "title": "Why entrepreneurs choose us",
+    "subtitle": "We simplify the complex process of company creation and management in Morocco.",
+    "items": {
+      "expertise": {
+        "title": "Local Expertise",
+        "description": "Deep knowledge of Moroccan laws and administrative procedures."
+      },
+      "digital": {
+        "title": "100% Digital",
+        "description": "Manage everything remotely. No need to travel."
+      },
+      "support": {
+        "title": "Dedicated Support",
+        "description": "A team of experts available to answer all your questions."
+      },
+      "speed": {
+        "title": "Speed & Efficiency",
+        "description": "We optimize delays to get your company up and running quickly."
+      }
+    }
+  },
+  "process": {
+    "badge": "Process",
+    "title": "How it works",
+    "subtitle": "Create your company in 3 simple steps.",
+    "steps": {
+      "1": {
+        "title": "Fill out the form",
+        "description": "Provide your information and choose your package in 5 minutes."
+      },
+      "2": {
+        "title": "We handle everything",
+        "description": "Our experts handle drafting statutes and administrative filing."
+      },
+      "3": {
+        "title": "Receive your documents",
+        "description": "Get your RC, ICE, and tax ID. Your company is ready!"
+      }
+    }
+  },
+  "testimonials": {
+    "badge": "Testimonials",
+    "title": "What our clients say",
+    "reviews": {
+      "1": {
+        "text": "Incredible service! My company was created in less than 10 days without me moving to Casablanca.",
+        "author": "Sarah M.",
+        "role": "CEO, TechStart"
+      },
+      "2": {
+        "text": "The accounting team is very professional. The dashboard makes managing my finances so easy.",
+        "author": "Karim B.",
+        "role": "Founder, Import-Export"
+      },
+      "3": {
+        "text": "I recommend their virtual office service. It gives a professional image to my business.",
+        "author": "John D.",
+        "role": "Digital Nomad"
+      }
+    }
+  },
+  "dashboard": {
+    "badge": "Dashboard",
+    "title": "A powerful dashboard",
+    "subtitle": "Track your accounting and documents in real-time.",
+    "features": [
+      "Real-time visualization of your cash flow",
+      "Automatic generation of invoices and quotes",
+      "Secure storage of all your legal documents",
+      "Direct chat with your assigned accountant"
+    ],
+    "cta": "Start now"
+  },
+  "partners": {
+    "title": "They trust us"
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title": "Frequently Asked Questions",
+    "items": {
+      "1": {
+        "question": "Do I need to be in Morocco to create my company?",
+        "answer": "No, our service is 100% remote. You can create your company from anywhere in the world."
+      },
+      "2": {
+        "question": "How long does it take?",
+        "answer": "Generally, the complete process takes between 7 to 10 business days after we receive all signed documents."
+      },
+      "3": {
+        "question": "What are the hidden costs?",
+        "answer": "There are no hidden costs. Our pricing includes professional fees. Only official registry fees (approx. 350 MAD) are extra if not specified."
+      },
+      "4": {
+        "question": "Can you handle accounting for existing companies?",
+        "answer": "Yes, we can take over the accounting of an existing company. Contact us for a personalized quote."
+      }
+    }
+  },
+  "footer": {
+    "company_desc": "Your trusted partner for company creation and accounting in Morocco.",
+    "quick_links": "Quick Links",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Policy",
+    "rights": "All rights reserved."
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "We are a team of accountants, legal experts, and developers passionate about entrepreneurship.",
+    "mission": {
+      "title": "Our Mission",
+      "text": "To simplify entrepreneurship in Morocco by removing administrative barriers through technology."
+    },
+    "values": {
+      "title": "Our Values",
+      "transparency": "Transparency",
+      "efficiency": "Efficiency",
+      "innovation": "Innovation"
+    }
+  },
+  "login": {
+    "title": "Welcome Back",
+    "subtitle": "Sign in to your account",
+    "email_label": "Email Address",
+    "password_label": "Password",
+    "submit": "Sign In",
+    "no_account": "Don't have an account?",
+    "signup": "Sign up"
+  },
+  "register": {
+    "title": "Create your company",
+    "subtitle": "Start your journey today",
+    "company_name": "Company Name (Proposed)",
+    "activity": "Activity / Industry",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "submit": "Start Registration",
+    "have_account": "Already have an account?",
+    "signin": "Sign in"
+  },
+  "admin": {
+    "sidebar": {
+      "overview": "Dashboard",
+      "clients": "Clients",
+      "companies": "Companies",
+      "documents": "Documents",
+      "settings": "Settings"
+    },
+    "stats": {
+      "total_clients": "Total Clients",
+      "companies_created": "Companies Created",
+      "pending": "Pending Applications",
+      "revenue": "Revenue this month"
+    },
+    "charts": {
+      "monthly_revenue": "Monthly Revenue",
+      "recent_activity": "Recent Activity",
+      "pending_apps": "Pending Applications",
+      "see_all": "See all"
+    },
+    "table": {
+      "client": "Client",
+      "company": "Company",
+      "type": "Type",
+      "city": "City",
+      "status": "Status",
+      "date": "Date",
+      "contact": "Contact",
+      "joined": "Joined",
+      "actions": "Actions"
+    }
+  },
+  "user_dashboard": {
+    "sidebar": {
+      "overview": "Dashboard",
+      "companies": "My Companies",
+      "documents": "Documents",
+      "messages": "Messages",
+      "settings": "Settings"
+    },
+    "stats": {
+      "companies": "Companies",
+      "revenue": "Turnover",
+      "days_left": "Days left"
+    },
+    "companies": {
+      "title": "My Companies",
+      "new": "New",
+      "active": "Active",
+      "pending": "Pending",
+      "details": "View Details",
+      "accounting": "Accounting"
+    },
+    "quick_actions": {
+      "title": "Quick Actions",
+      "upload": "Upload Doc",
+      "contact": "Contact",
+      "download": "Download",
+      "new_company": "New Company"
+    }
+  }
+}

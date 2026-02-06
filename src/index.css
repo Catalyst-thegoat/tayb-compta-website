@@ -1,0 +1,320 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 20% 98%;
+  --foreground: 220 20% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 220 20% 10%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 220 20% 10%;
+  --primary: 212 52% 24%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 25% 95%;
+  --secondary-foreground: 220 20% 10%;
+  --muted: 210 20% 96%;
+  --muted-foreground: 220 10% 45%;
+  --accent: 212 52% 24%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 212 30% 85%;
+  --input: 212 30% 85%;
+  --ring: 212 52% 24%;
+  --radius: 14px;
+  
+  /* Moroccan Color Palette */
+  --moroccan-blue: #1E3A5F;
+  --moroccan-blue-dark: #16304D;
+  --moroccan-blue-light: #2A4A73;
+  --moroccan-gold: #C9A227;
+  --moroccan-gold-light: #D4B43A;
+  --moroccan-white: #FFFFFF;
+  --moroccan-cream: #F6F7F9;
+  --moroccan-gray: #EAF0F6;
+  --grout-line: rgba(30, 58, 95, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--moroccan-cream);
+  color: #101827;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+/* Moroccan Tile Styles */
+.moroccan-tile {
+  background: white;
+  border-radius: 18px;
+  border: 1px solid var(--grout-line);
+  box-shadow: 0 18px 40px rgba(30, 58, 95, 0.10);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.moroccan-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 22px 48px rgba(30, 58, 95, 0.14);
+}
+
+.moroccan-tile-sm {
+  border-radius: 14px;
+}
+
+.moroccan-tile-xs {
+  border-radius: 10px;
+}
+
+/* Primary Button */
+.btn-primary {
+  background-color: var(--moroccan-blue);
+  color: white;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 10px 24px rgba(30, 58, 95, 0.20);
+}
+
+.btn-primary:hover {
+  background-color: var(--moroccan-blue-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(30, 58, 95, 0.28);
+}
+
+/* Secondary Button */
+.btn-secondary {
+  background-color: white;
+  color: var(--moroccan-blue);
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 15px;
+  border: 1px solid var(--grout-line);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-secondary:hover {
+  background-color: var(--moroccan-gray);
+  border-color: var(--moroccan-blue);
+}
+
+/* Zelij Pattern Background */
+.zelij-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%231E3A5F' fill-opacity='0.04'%3E%3Cpath d='M30 0L60 30L30 60L0 30L30 0zm0 10L10 30l20 20 20-20L30 10z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Navigation */
+.nav-link {
+  color: #6B7280;
+  font-weight: 500;
+  font-size: 14px;
+  transition: color 0.2s ease;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: var(--moroccan-blue);
+}
+
+/* Form Inputs */
+.moroccan-input {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 1px solid var(--grout-line);
+  background: white;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.moroccan-input:focus {
+  outline: none;
+  border-color: var(--moroccan-blue);
+  box-shadow: 0 0 0 3px rgba(30, 58, 95, 0.12);
+}
+
+/* Stepper */
+.stepper-step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stepper-number {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.stepper-number.active {
+  background-color: var(--moroccan-blue);
+  color: white;
+}
+
+.stepper-number.completed {
+  background-color: var(--moroccan-gold);
+  color: white;
+}
+
+.stepper-number.pending {
+  background-color: var(--moroccan-gray);
+  color: #6B7280;
+}
+
+/* Dashboard Card */
+.dashboard-card {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid var(--grout-line);
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(30, 58, 95, 0.06);
+}
+
+/* Status Badge */
+.status-badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.status-badge.pending {
+  background-color: #FEF3C7;
+  color: #92400E;
+}
+
+.status-badge.active {
+  background-color: #D1FAE5;
+  color: #065F46;
+}
+
+.status-badge.completed {
+  background-color: #DBEAFE;
+  color: var(--moroccan-blue);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--moroccan-gray);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--moroccan-blue);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--moroccan-blue-dark);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+.animate-slideInLeft {
+  animation: slideInLeft 0.6s ease forwards;
+}
+
+.animate-slideInRight {
+  animation: slideInRight 0.6s ease forwards;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .moroccan-tile {
+    border-radius: 14px;
+  }
+  
+  h1 {
+    font-size: 28px !important;
+  }
+  
+  h2 {
+    font-size: 24px !important;
+  }
+}
+
+/* Gold accent elements */
+.gold-accent {
+  color: var(--moroccan-gold);
+}
+
+.gold-bg {
+  background-color: var(--moroccan-gold);
+}
+
+/* Grout line divider */
+.grout-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--grout-line), transparent);
+}

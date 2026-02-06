@@ -1,0 +1,355 @@
+{
+  "nav": {
+    "services": "服务",
+    "create": "创建",
+    "pricing": "价格",
+    "cities": "城市",
+    "contact": "联系",
+    "login": "登录",
+    "register_company": "创建我的公司",
+    "my_space": "我的空间",
+    "logout": "退出",
+    "admin_dashboard": "管理仪表板"
+  },
+  "hero": {
+    "expert_accountant": "摩洛哥注册会计师",
+    "headline": "在摩洛哥创建您的公司。",
+    "subheadline": "在线会计，量身定制的建议，以及为摩洛哥和外国企业家提供的远程支持。",
+    "start_registration": "开始注册",
+    "discover_services": "了解我们的服务",
+    "start_today": "今天开始",
+    "experience": "+20 年经验",
+    "cities_count": "5 个城市",
+    "online_100": "100% 在线"
+  },
+  "services": {
+    "title": "创办和管理公司所需的一切",
+    "subtitle": "为您的创业之旅的每一步提供完整和个性化的解决方案。",
+    "badge": "我们的服务",
+    "view_packages": "查看套餐",
+    "items": {
+      "creation": {
+        "title": "公司成立",
+        "description": "有限责任公司 (SARL), 简易股份公司 (SAS), 个人独资企业等。我们处理所有行政手续。"
+      },
+      "accounting": {
+        "title": "会计",
+        "description": "簿记，纳税申报，月度和年度报告。"
+      },
+      "virtual_office": {
+        "title": "虚拟办公室",
+        "description": "著名的商业地址 + 邮件接收和管理。"
+      },
+      "advisory": {
+        "title": "咨询与税务",
+        "description": "税务优化和遵守摩洛哥法律。"
+      }
+    }
+  },
+  "pricing": {
+    "title": "透明定价",
+    "subtitle": "价格清晰，无隐形费用。选择适合您需求的计划。",
+    "badge": "我们的计划",
+    "popular": "最受欢迎",
+    "per_year": "每年",
+    "currency": "MAD",
+    "note": "所有价格均为摩洛哥迪拉姆 (MAD)，不含增值税。官方注册费另计。",
+    "starter": {
+      "name": "入门版",
+      "description": "适合刚起步的企业家",
+      "cta": "选择入门版",
+      "features": [
+        "公司成立 (SARL, SAS)",
+        "名称保留",
+        "法律文件",
+        "商业登记处注册",
+        "存款证明",
+        "邮件支持"
+      ]
+    },
+    "pro": {
+      "name": "专业版",
+      "description": "适合成长型企业",
+      "cta": "选择专业版",
+      "features": [
+        "包含入门版所有功能",
+        "全面簿记",
+        "纳税申报 (增值税, 企业所得税)",
+        "年度资产负债表",
+        "虚拟办公室 6 个月",
+        "优先支持",
+        "在线仪表板"
+      ]
+    },
+    "scale": {
+      "name": "规模版",
+      "description": "适合成熟企业",
+      "cta": "选择规模版",
+      "features": [
+        "包含专业版所有功能",
+        "个性化税务建议",
+        "税务优化",
+        "虚拟办公室 1 年",
+        "专业网站",
+        "AI 集成 (cortex-v)",
+        "专属支持",
+        "直接消息"
+      ]
+    }
+  },
+  "cities": {
+    "title": "在摩洛哥主要城市开设您的公司",
+    "subtitle": "我们处理王国所有主要城市的当地政府手续。",
+    "badge": "我们的城市",
+    "casablanca": {
+      "name": "卡萨布兰卡",
+      "description": "经济首都"
+    },
+    "rabat": {
+      "name": "拉巴特",
+      "description": "行政首都"
+    },
+    "marrakech": {
+      "name": "马拉喀什",
+      "description": "皇城"
+    },
+    "tangier": {
+      "name": "丹吉尔",
+      "description": "非洲门户"
+    },
+    "essaouira": {
+      "name": "索维拉",
+      "description": "大西洋明珠"
+    }
+  },
+  "contact": {
+    "title": "让我们谈谈您的项目",
+    "subtitle": "准备好创建您的公司了吗？联系我们进行免费的初步咨询。",
+    "badge": "联系",
+    "form": {
+      "name": "全名",
+      "email": "电子邮件",
+      "phone": "电话",
+      "message": "留言",
+      "submit": "发送",
+      "success_title": "消息已发送！",
+      "success_message": "我们将尽快回复您。",
+      "placeholder_name": "您的名字",
+      "placeholder_email": "your@email.com",
+      "placeholder_phone": "+212 6XX-XXXXXX",
+      "placeholder_message": "描述您的项目..."
+    },
+    "info": {
+      "title": "联系信息",
+      "email": "电子邮件",
+      "phone": "电话",
+      "hours": "工作时间",
+      "hours_days": "周一 - 周五",
+      "offices": "办公室"
+    }
+  },
+  "why": {
+    "badge": "为什么选择我们",
+    "title": "为什么企业家选择我们",
+    "subtitle": "我们简化了在摩洛哥创建和管理公司的复杂流程。",
+    "items": {
+      "expertise": {
+        "title": "本地专长",
+        "description": "深入了解摩洛哥法律和行政程序。"
+      },
+      "digital": {
+        "title": "100% 数字化",
+        "description": "远程管理一切。无需出差。"
+      },
+      "support": {
+        "title": "专属支持",
+        "description": "专家团队随时为您解答所有问题。"
+      },
+      "speed": {
+        "title": "速度与效率",
+        "description": "我们优化流程，让您的公司快速运营。"
+      }
+    }
+  },
+  "process": {
+    "badge": "流程",
+    "title": "如何运作",
+    "subtitle": "只需 3 个简单步骤即可创建您的公司。",
+    "steps": {
+      "1": {
+        "title": "填写表格",
+        "description": "在 5 分钟内提供您的信息并选择您的套餐。"
+      },
+      "2": {
+        "title": "我们处理一切",
+        "description": "我们的专家负责起草章程和行政申报。"
+      },
+      "3": {
+        "title": "接收您的文件",
+        "description": "获取您的 RC, ICE 和税务 ID。您的公司准备好了！"
+      }
+    }
+  },
+  "testimonials": {
+    "badge": "推荐",
+    "title": "客户评价",
+    "reviews": {
+      "1": {
+        "text": "令人难以置信的服务！我的公司在不到 10 天的时间内成立，而我无需搬到卡萨布兰卡。",
+        "author": "Sarah M.",
+        "role": "CEO, TechStart"
+      },
+      "2": {
+        "text": "会计团队非常专业。仪表板使管理我的财务变得非常容易。",
+        "author": "Karim B.",
+        "role": "创始人, 进出口"
+      },
+      "3": {
+        "text": "我推荐他们的虚拟办公室服务。它为我的企业树立了专业形象。",
+        "author": "John D.",
+        "role": "数字游民"
+      }
+    }
+  },
+  "dashboard": {
+    "badge": "仪表板",
+    "title": "强大的仪表板",
+    "subtitle": "实时跟踪您的会计和文件。",
+    "features": [
+      "实时可视化您的现金流",
+      "自动生成发票和报价单",
+      "安全存储所有法律文件",
+      "与您的指定会计师直接聊天"
+    ],
+    "cta": "现在开始"
+  },
+  "partners": {
+    "title": "他们信任我们"
+  },
+  "faq": {
+    "badge": "常见问题",
+    "title": "常见问题解答",
+    "items": {
+      "1": {
+        "question": "我需要在摩洛哥才能创建公司吗？",
+        "answer": "不需要，我们的服务是 100% 远程的。您可以在世界任何地方创建您的公司。"
+      },
+      "2": {
+        "question": "这需要多长时间？",
+        "answer": "通常，在收到所有签署的文件后，整个过程需要 7 到 10 个工作日。"
+      },
+      "3": {
+        "question": "有隐形费用吗？",
+        "answer": "没有隐形费用。我们的价格包含专业费用。如果没有特别说明，只有官方注册费（约 350 MAD）是额外的。"
+      },
+      "4": {
+        "question": "你们能处理现有公司的会计吗？",
+        "answer": "可以，我们可以接管现有公司的会计工作。联系我们获取个性化报价。"
+      }
+    }
+  },
+  "footer": {
+    "company_desc": "您在摩洛哥创建公司和会计的值得信赖的合作伙伴。",
+    "quick_links": "快速链接",
+    "legal": "法律",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "cookies": "Cookie 政策",
+    "rights": "版权所有。"
+  },
+  "about": {
+    "title": "关于我们",
+    "subtitle": "我们是一支由会计师、法律专家和开发人员组成的团队，热衷于创业。",
+    "mission": {
+      "title": "我们的使命",
+      "text": "通过技术消除行政障碍，简化摩洛哥的创业。"
+    },
+    "values": {
+      "title": "我们的价值观",
+      "transparency": "透明",
+      "efficiency": "效率",
+      "innovation": "创新"
+    }
+  },
+  "login": {
+    "title": "欢迎回来",
+    "subtitle": "登录您的账户",
+    "email_label": "电子邮件地址",
+    "password_label": "密码",
+    "submit": "登录",
+    "no_account": "没有账户？",
+    "signup": "注册"
+  },
+  "register": {
+    "title": "创建您的公司",
+    "subtitle": "今天开始您的旅程",
+    "company_name": "公司名称（提议）",
+    "activity": "活动 / 行业",
+    "email": "电子邮件地址",
+    "phone": "电话号码",
+    "submit": "开始注册",
+    "have_account": "已有账户？",
+    "signin": "登录"
+  },
+  "admin": {
+    "sidebar": {
+      "overview": "仪表板",
+      "clients": "客户",
+      "companies": "公司",
+      "documents": "文件",
+      "settings": "设置"
+    },
+    "stats": {
+      "total_clients": "客户总数",
+      "companies_created": "已创建公司",
+      "pending": "待处理申请",
+      "revenue": "本月收入"
+    },
+    "charts": {
+      "monthly_revenue": "月收入",
+      "recent_activity": "最近活动",
+      "pending_apps": "待处理申请",
+      "see_all": "查看全部"
+    },
+    "table": {
+      "client": "客户",
+      "company": "公司",
+      "type": "类型",
+      "city": "城市",
+      "status": "状态",
+      "date": "日期",
+      "contact": "联系",
+      "joined": "加入时间",
+      "actions": "操作"
+    }
+  },
+  "user_dashboard": {
+    "sidebar": {
+      "overview": "仪表板",
+      "companies": "我的公司",
+      "documents": "文件",
+      "messages": "消息",
+      "settings": "设置"
+    },
+    "stats": {
+      "companies": "公司",
+      "revenue": "营业额",
+      "days_left": "剩余天数"
+    },
+    "companies": {
+      "title": "我的公司",
+      "new": "新建",
+      "active": "活跃",
+      "pending": "待处理",
+      "details": "查看详情",
+      "accounting": "会计"
+    },
+    "quick_actions": {
+      "title": "快速操作",
+      "upload": "上传文件",
+      "contact": "联系",
+      "download": "下载",
+      "new_company": "新公司"
+    }
+  }
+}

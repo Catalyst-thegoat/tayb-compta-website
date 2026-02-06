@@ -1,0 +1,355 @@
+{
+  "nav": {
+    "services": "Servicios",
+    "create": "Crear",
+    "pricing": "Precios",
+    "cities": "Ciudades",
+    "contact": "Contacto",
+    "login": "Iniciar sesión",
+    "register_company": "Crear mi empresa",
+    "my_space": "Mi espacio",
+    "logout": "Cerrar sesión",
+    "admin_dashboard": "Panel de administración"
+  },
+  "hero": {
+    "expert_accountant": "Contador experto en Marruecos",
+    "headline": "Cree su empresa en Marruecos.",
+    "subheadline": "Contabilidad en línea, asesoramiento a medida y soporte remoto para empresarios marroquíes y extranjeros.",
+    "start_registration": "Iniciar mi registro",
+    "discover_services": "Descubrir nuestros servicios",
+    "start_today": "Empezar hoy",
+    "experience": "+20 años de experiencia",
+    "cities_count": "5 ciudades",
+    "online_100": "100% en línea"
+  },
+  "services": {
+    "title": "Todo lo necesario para iniciar y gestionar su empresa",
+    "subtitle": "Soluciones completas y personalizadas para cada etapa de su viaje empresarial.",
+    "badge": "Nuestros Servicios",
+    "view_packages": "Ver paquetes",
+    "items": {
+      "creation": {
+        "title": "Creación de empresa",
+        "description": "SARL, SAS, Autónomo, y más. Gestionamos todos los trámites administrativos."
+      },
+      "accounting": {
+        "title": "Contabilidad",
+        "description": "Teneduría de libros, declaraciones fiscales, informes mensuales y anuales."
+      },
+      "virtual_office": {
+        "title": "Oficina Virtual",
+        "description": "Dirección comercial prestigiosa + recepción y gestión de correo."
+      },
+      "advisory": {
+        "title": "Asesoramiento y Fiscalidad",
+        "description": "Optimización fiscal y cumplimiento con la legislación marroquí."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Precios transparentes",
+    "subtitle": "Precios claros sin sorpresas. Elija el plan que se adapte a sus necesidades.",
+    "badge": "Nuestros Planes",
+    "popular": "Más Popular",
+    "per_year": "por año",
+    "currency": "MAD",
+    "note": "Todos los precios están en Dirhams marroquíes (MAD) y excluyen el IVA. Las tasas oficiales de registro son adicionales.",
+    "starter": {
+      "name": "Starter",
+      "description": "Para emprendedores que comienzan",
+      "cta": "Elegir Starter",
+      "features": [
+        "Creación de empresa (SARL, SAS)",
+        "Reserva de nombre",
+        "Documentos legales",
+        "Registro en el Registro Mercantil",
+        "Certificado de depósito",
+        "Soporte por correo electrónico"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "description": "Para empresas en crecimiento",
+      "cta": "Elegir Pro",
+      "features": [
+        "Todo en el plan Starter",
+        "Teneduría de libros completa",
+        "Declaraciones fiscales (IVA, IS)",
+        "Balance anual",
+        "Oficina virtual 6 meses",
+        "Soporte prioritario",
+        "Panel en línea"
+      ]
+    },
+    "scale": {
+      "name": "Scale",
+      "description": "Para empresas establecidas",
+      "cta": "Elegir Scale",
+      "features": [
+        "Todo en el plan Pro",
+        "Asesoramiento fiscal personalizado",
+        "Optimización fiscal",
+        "Oficina virtual 1 año",
+        "Sitio web profesional",
+        "Integración IA (cortex-v)",
+        "Soporte dedicado",
+        "Mensajería directa"
+      ]
+    }
+  },
+  "cities": {
+    "title": "Abra su empresa en las principales ciudades de Marruecos",
+    "subtitle": "Gestionamos los trámites con las autoridades locales en todas las ciudades principales del reino.",
+    "badge": "Nuestras Ciudades",
+    "casablanca": {
+      "name": "Casablanca",
+      "description": "Capital Económica"
+    },
+    "rabat": {
+      "name": "Rabat",
+      "description": "Capital Administrativa"
+    },
+    "marrakech": {
+      "name": "Marrakech",
+      "description": "Ciudad Imperial"
+    },
+    "tangier": {
+      "name": "Tánger",
+      "description": "Puerta de África"
+    },
+    "essaouira": {
+      "name": "Essaouira",
+      "description": "Perla del Atlántico"
+    }
+  },
+  "contact": {
+    "title": "Hablemos de su proyecto",
+    "subtitle": "¿Listo para crear su empresa? Contáctenos para una consulta inicial gratuita.",
+    "badge": "Contacto",
+    "form": {
+      "name": "Nombre completo",
+      "email": "Correo electrónico",
+      "phone": "Teléfono",
+      "message": "Mensaje",
+      "submit": "Enviar",
+      "success_title": "¡Mensaje enviado!",
+      "success_message": "Le responderemos lo antes posible.",
+      "placeholder_name": "Su nombre",
+      "placeholder_email": "su@email.com",
+      "placeholder_phone": "+212 6XX-XXXXXX",
+      "placeholder_message": "Describa su proyecto..."
+    },
+    "info": {
+      "title": "Información de contacto",
+      "email": "Correo electrónico",
+      "phone": "Teléfono",
+      "hours": "Horario",
+      "hours_days": "Lunes - Viernes",
+      "offices": "Oficinas"
+    }
+  },
+  "why": {
+    "badge": "Por qué nosotros",
+    "title": "Por qué los empresarios nos eligen",
+    "subtitle": "Simplificamos el complejo proceso de creación y gestión de empresas en Marruecos.",
+    "items": {
+      "expertise": {
+        "title": "Experiencia Local",
+        "description": "Profundo conocimiento de las leyes marroquíes y procedimientos administrativos."
+      },
+      "digital": {
+        "title": "100% Digital",
+        "description": "Gestione todo de forma remota. Sin necesidad de viajar."
+      },
+      "support": {
+        "title": "Soporte Dedicado",
+        "description": "Un equipo de expertos disponible para responder a todas sus preguntas."
+      },
+      "speed": {
+        "title": "Rapidez y Eficiencia",
+        "description": "Optimizamos los plazos para que su empresa esté operativa rápidamente."
+      }
+    }
+  },
+  "process": {
+    "badge": "Proceso",
+    "title": "Cómo funciona",
+    "subtitle": "Cree su empresa en 3 pasos sencillos.",
+    "steps": {
+      "1": {
+        "title": "Rellene el formulario",
+        "description": "Proporcione su información y elija su paquete en 5 minutos."
+      },
+      "2": {
+        "title": "Nos encargamos de todo",
+        "description": "Nuestros expertos se encargan de redactar estatutos y trámites administrativos."
+      },
+      "3": {
+        "title": "Reciba sus documentos",
+        "description": "Obtenga su RC, ICE e identificación fiscal. ¡Su empresa está lista!"
+      }
+    }
+  },
+  "testimonials": {
+    "badge": "Testimonios",
+    "title": "Lo que dicen nuestros clientes",
+    "reviews": {
+      "1": {
+        "text": "¡Servicio increíble! Mi empresa se creó en menos de 10 días sin que yo me mudara a Casablanca.",
+        "author": "Sarah M.",
+        "role": "CEO, TechStart"
+      },
+      "2": {
+        "text": "El equipo de contabilidad es muy profesional. El panel hace que gestionar mis finanzas sea muy fácil.",
+        "author": "Karim B.",
+        "role": "Fundador, Import-Export"
+      },
+      "3": {
+        "text": "Recomiendo su servicio de oficina virtual. Da una imagen profesional a mi negocio.",
+        "author": "John D.",
+        "role": "Nómada Digital"
+      }
+    }
+  },
+  "dashboard": {
+    "badge": "Panel de Control",
+    "title": "Un panel potente",
+    "subtitle": "Siga su contabilidad y documentos en tiempo real.",
+    "features": [
+      "Visualización en tiempo real de su flujo de caja",
+      "Generación automática de facturas y presupuestos",
+      "Almacenamiento seguro de todos sus documentos legales",
+      "Chat directo con su contador asignado"
+    ],
+    "cta": "Empezar ahora"
+  },
+  "partners": {
+    "title": "Confían en nosotros"
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title": "Preguntas Frecuentes",
+    "items": {
+      "1": {
+        "question": "¿Necesito estar en Marruecos para crear mi empresa?",
+        "answer": "No, nuestro servicio es 100% remoto. Puede crear su empresa desde cualquier lugar del mundo."
+      },
+      "2": {
+        "question": "¿Cuánto tiempo tarda?",
+        "answer": "Generalmente, el proceso completo tarda entre 7 a 10 días hábiles después de recibir todos los documentos firmados."
+      },
+      "3": {
+        "question": "¿Hay costos ocultos?",
+        "answer": "No hay costos ocultos. Nuestros precios incluyen honorarios profesionales. Solo las tasas oficiales de registro (aprox. 350 MAD) son adicionales si no se especifica."
+      },
+      "4": {
+        "question": "¿Pueden manejar la contabilidad de empresas existentes?",
+        "answer": "Sí, podemos hacernos cargo de la contabilidad de una empresa existente. Contáctenos para un presupuesto personalizado."
+      }
+    }
+  },
+  "footer": {
+    "company_desc": "Su socio de confianza para la creación de empresas y contabilidad en Marruecos.",
+    "quick_links": "Enlaces Rápidos",
+    "legal": "Legal",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio",
+    "cookies": "Política de Cookies",
+    "rights": "Todos los derechos reservados."
+  },
+  "about": {
+    "title": "Sobre Nosotros",
+    "subtitle": "Somos un equipo de contadores, expertos legales y desarrolladores apasionados por el emprendimiento.",
+    "mission": {
+      "title": "Nuestra Misión",
+      "text": "Simplificar el emprendimiento en Marruecos eliminando barreras administrativas a través de la tecnología."
+    },
+    "values": {
+      "title": "Nuestros Valores",
+      "transparency": "Transparencia",
+      "efficiency": "Eficiencia",
+      "innovation": "Innovación"
+    }
+  },
+  "login": {
+    "title": "Bienvenido de nuevo",
+    "subtitle": "Inicie sesión en su cuenta",
+    "email_label": "Correo electrónico",
+    "password_label": "Contraseña",
+    "submit": "Iniciar sesión",
+    "no_account": "¿No tiene una cuenta?",
+    "signup": "Registrarse"
+  },
+  "register": {
+    "title": "Cree su empresa",
+    "subtitle": "Comience su viaje hoy",
+    "company_name": "Nombre de la empresa (Propuesto)",
+    "activity": "Actividad / Industria",
+    "email": "Correo electrónico",
+    "phone": "Número de teléfono",
+    "submit": "Iniciar registro",
+    "have_account": "¿Ya tiene una cuenta?",
+    "signin": "Iniciar sesión"
+  },
+  "admin": {
+    "sidebar": {
+      "overview": "Panel",
+      "clients": "Clientes",
+      "companies": "Empresas",
+      "documents": "Documentos",
+      "settings": "Configuración"
+    },
+    "stats": {
+      "total_clients": "Total Clientes",
+      "companies_created": "Empresas Creadas",
+      "pending": "Solicitudes Pendientes",
+      "revenue": "Ingresos este mes"
+    },
+    "charts": {
+      "monthly_revenue": "Ingresos Mensuales",
+      "recent_activity": "Actividad Reciente",
+      "pending_apps": "Solicitudes Pendientes",
+      "see_all": "Ver todo"
+    },
+    "table": {
+      "client": "Cliente",
+      "company": "Empresa",
+      "type": "Tipo",
+      "city": "Ciudad",
+      "status": "Estado",
+      "date": "Fecha",
+      "contact": "Contacto",
+      "joined": "Unido",
+      "actions": "Acciones"
+    }
+  },
+  "user_dashboard": {
+    "sidebar": {
+      "overview": "Panel",
+      "companies": "Mis empresas",
+      "documents": "Documentos",
+      "messages": "Mensajes",
+      "settings": "Configuración"
+    },
+    "stats": {
+      "companies": "Empresas",
+      "revenue": "Facturación",
+      "days_left": "Días restantes"
+    },
+    "companies": {
+      "title": "Mis empresas",
+      "new": "Nueva",
+      "active": "Activa",
+      "pending": "Pendiente",
+      "details": "Ver detalles",
+      "accounting": "Contabilidad"
+    },
+    "quick_actions": {
+      "title": "Acciones rápidas",
+      "upload": "Subir doc",
+      "contact": "Contactar",
+      "download": "Descargar",
+      "new_company": "Nueva empresa"
+    }
+  }
+}

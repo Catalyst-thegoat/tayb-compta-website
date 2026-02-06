@@ -1,0 +1,355 @@
+{
+  "nav": {
+    "services": "Services",
+    "create": "Créer",
+    "pricing": "Tarifs",
+    "cities": "Villes",
+    "contact": "Contact",
+    "login": "Connexion",
+    "register_company": "Créer mon entreprise",
+    "my_space": "Mon espace",
+    "logout": "Déconnexion",
+    "admin_dashboard": "Tableau de bord Admin"
+  },
+  "hero": {
+    "expert_accountant": "Expert-comptable au Maroc",
+    "headline": "Créez votre entreprise au Maroc.",
+    "subheadline": "Comptabilité en ligne, conseil sur-mesure, et accompagnement à distance pour entrepreneurs marocains et étrangers.",
+    "start_registration": "Démarrer mon inscription",
+    "discover_services": "Découvrir nos services",
+    "start_today": "Commencez dès aujourd'hui",
+    "experience": "+20 ans d'expérience",
+    "cities_count": "5 villes",
+    "online_100": "100% en ligne"
+  },
+  "services": {
+    "title": "Tout ce qu'il faut pour lancer et gérer votre société",
+    "subtitle": "Des solutions complètes et personnalisées pour chaque étape de votre parcours entrepreneurial.",
+    "badge": "Nos Services",
+    "view_packages": "Voir les forfaits",
+    "items": {
+      "creation": {
+        "title": "Création de société",
+        "description": "SARL, SAS, SARLAU, et plus. Nous gérons toutes les démarches administratives."
+      },
+      "accounting": {
+        "title": "Comptabilité",
+        "description": "Tenue, déclarations fiscales, reporting mensuel et annuel."
+      },
+      "virtual_office": {
+        "title": "Bureau virtuel",
+        "description": "Adresse commerciale prestigieuse + réception et gestion du courrier."
+      },
+      "advisory": {
+        "title": "Conseil & fiscalité",
+        "description": "Optimisation fiscale et mise en conformité avec la législation marocaine."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Forfaits transparents",
+    "subtitle": "Des prix clairs sans surprises. Choisissez le forfait qui correspond à vos besoins.",
+    "badge": "Nos Forfaits",
+    "popular": "Le plus populaire",
+    "per_year": "par an",
+    "currency": "DH",
+    "note": "Tous les prix sont en Dirhams Marocains (MAD) et hors TVA. Frais d'enregistrement officiels en sus.",
+    "starter": {
+      "name": "Starter",
+      "description": "Pour les entrepreneurs qui démarrent",
+      "cta": "Choisir Starter",
+      "features": [
+        "Création de société (SARL, SAS)",
+        "Réservation de dénomination",
+        "Documents réglementaires",
+        "Immatriculation RC",
+        "Attestation de dépôt",
+        "Support email"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "description": "Pour les entreprises en croissance",
+      "cta": "Choisir Pro",
+      "features": [
+        "Tout du forfait Starter",
+        "Tenue comptable complète",
+        "Déclarations fiscales (TVA, IS)",
+        "Bilan annuel",
+        "Bureau virtuel 6 mois",
+        "Support prioritaire",
+        "Tableau de bord en ligne"
+      ]
+    },
+    "scale": {
+      "name": "Scale",
+      "description": "Pour les entreprises établies",
+      "cta": "Choisir Scale",
+      "features": [
+        "Tout du forfait Pro",
+        "Conseil fiscal personnalisé",
+        "Optimisation fiscale",
+        "Bureau virtuel 1 an",
+        "Site web professionnel",
+        "Intégration IA (cortex-v)",
+        "Accompagnement dédié",
+        "Messagerie directe"
+      ]
+    }
+  },
+  "cities": {
+    "title": "Ouvrez votre société dans les grandes villes du Maroc",
+    "subtitle": "Nous gérons les démarches auprès des autorités locales dans toutes les principales villes du royaume.",
+    "badge": "Nos Villes",
+    "casablanca": {
+      "name": "Casablanca",
+      "description": "Capitale économique"
+    },
+    "rabat": {
+      "name": "Rabat",
+      "description": "Capitale administrative"
+    },
+    "marrakech": {
+      "name": "Marrakech",
+      "description": "Ville impériale"
+    },
+    "tangier": {
+      "name": "Tanger",
+      "description": "Porte de l'Afrique"
+    },
+    "essaouira": {
+      "name": "Essaouira",
+      "description": "Perle de l'Atlantique"
+    }
+  },
+  "contact": {
+    "title": "Parlons de votre projet",
+    "subtitle": "Prêt à créer votre entreprise ? Contactez-nous pour un premier échange gratuit.",
+    "badge": "Contact",
+    "form": {
+      "name": "Nom complet",
+      "email": "Email",
+      "phone": "Téléphone",
+      "message": "Message",
+      "submit": "Envoyer",
+      "success_title": "Message envoyé !",
+      "success_message": "Nous vous répondrons dans les plus brefs délais.",
+      "placeholder_name": "Votre nom",
+      "placeholder_email": "votre@email.com",
+      "placeholder_phone": "+212 6XX-XXXXXX",
+      "placeholder_message": "Décrivez votre projet..."
+    },
+    "info": {
+      "title": "Coordonnées",
+      "email": "Email",
+      "phone": "Téléphone",
+      "hours": "Horaires",
+      "hours_days": "Lundi - Vendredi",
+      "offices": "Bureaux"
+    }
+  },
+  "why": {
+    "badge": "Pourquoi Nous",
+    "title": "Pourquoi les entrepreneurs nous choisissent",
+    "subtitle": "Nous simplifions le processus complexe de création et de gestion d'entreprise au Maroc.",
+    "items": {
+      "expertise": {
+        "title": "Expertise Locale",
+        "description": "Connaissance approfondie des lois marocaines et des procédures administratives."
+      },
+      "digital": {
+        "title": "100% Digital",
+        "description": "Gérez tout à distance. Pas besoin de vous déplacer."
+      },
+      "support": {
+        "title": "Support Dédié",
+        "description": "Une équipe d'experts disponible pour répondre à toutes vos questions."
+      },
+      "speed": {
+        "title": "Rapidité & Efficacité",
+        "description": "Nous optimisons les délais pour que votre entreprise soit opérationnelle rapidement."
+      }
+    }
+  },
+  "process": {
+    "badge": "Processus",
+    "title": "Comment ça marche",
+    "subtitle": "Créez votre entreprise en 3 étapes simples.",
+    "steps": {
+      "1": {
+        "title": "Remplissez le formulaire",
+        "description": "Fournissez vos informations et choisissez votre forfait en 5 minutes."
+      },
+      "2": {
+        "title": "Nous gérons tout",
+        "description": "Nos experts s'occupent de la rédaction des statuts et du dépôt administratif."
+      },
+      "3": {
+        "title": "Recevez vos documents",
+        "description": "Obtenez votre RC, ICE et identifiant fiscal. Votre entreprise est prête !"
+      }
+    }
+  },
+  "testimonials": {
+    "badge": "Témoignages",
+    "title": "Ce que disent nos clients",
+    "reviews": {
+      "1": {
+        "text": "Service incroyable ! Ma société a été créée en moins de 10 jours sans que je me déplace à Casablanca.",
+        "author": "Sarah M.",
+        "role": "CEO, TechStart"
+      },
+      "2": {
+        "text": "L'équipe comptable est très professionnelle. Le tableau de bord rend la gestion de mes finances si facile.",
+        "author": "Karim B.",
+        "role": "Fondateur, Import-Export"
+      },
+      "3": {
+        "text": "Je recommande leur service de bureau virtuel. Cela donne une image professionnelle à mon entreprise.",
+        "author": "John D.",
+        "role": "Digital Nomad"
+      }
+    }
+  },
+  "dashboard": {
+    "badge": "Tableau de Bord",
+    "title": "Un tableau de bord puissant",
+    "subtitle": "Suivez votre comptabilité et vos documents en temps réel.",
+    "features": [
+      "Visualisation en temps réel de votre trésorerie",
+      "Génération automatique de factures et devis",
+      "Stockage sécurisé de tous vos documents légaux",
+      "Chat direct avec votre comptable attitré"
+    ],
+    "cta": "Commencer maintenant"
+  },
+  "partners": {
+    "title": "Ils nous font confiance"
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title": "Questions Fréquentes",
+    "items": {
+      "1": {
+        "question": "Dois-je être au Maroc pour créer mon entreprise ?",
+        "answer": "Non, notre service est 100% à distance. Vous pouvez créer votre entreprise de n'importe où dans le monde."
+      },
+      "2": {
+        "question": "Combien de temps cela prend-il ?",
+        "answer": "Généralement, le processus complet prend entre 7 à 10 jours ouvrables après réception de tous les documents signés."
+      },
+      "3": {
+        "question": "Y a-t-il des coûts cachés ?",
+        "answer": "Il n'y a pas de coûts cachés. Nos prix incluent les honoraires professionnels. Seuls les frais officiels d'enregistrement (env. 350 MAD) sont en sus si non spécifié."
+      },
+      "4": {
+        "question": "Pouvez-vous gérer la comptabilité d'entreprises existantes ?",
+        "answer": "Oui, nous pouvons reprendre la comptabilité d'une entreprise existante. Contactez-nous pour un devis personnalisé."
+      }
+    }
+  },
+  "footer": {
+    "company_desc": "Votre partenaire de confiance pour la création d'entreprise et la comptabilité au Maroc.",
+    "quick_links": "Liens Rapides",
+    "legal": "Légal",
+    "privacy": "Politique de Confidentialité",
+    "terms": "Conditions d'Utilisation",
+    "cookies": "Politique de Cookies",
+    "rights": "Tous droits réservés."
+  },
+  "about": {
+    "title": "À Propos",
+    "subtitle": "Nous sommes une équipe d'experts-comptables, juristes et développeurs passionnés par l'entrepreneuriat.",
+    "mission": {
+      "title": "Notre Mission",
+      "text": "Simplifier l'entrepreneuriat au Maroc en supprimant les barrières administratives grâce à la technologie."
+    },
+    "values": {
+      "title": "Nos Valeurs",
+      "transparency": "Transparence",
+      "efficiency": "Efficacité",
+      "innovation": "Innovation"
+    }
+  },
+  "login": {
+    "title": "Bon retour",
+    "subtitle": "Connectez-vous à votre compte",
+    "email_label": "Adresse Email",
+    "password_label": "Mot de passe",
+    "submit": "Se connecter",
+    "no_account": "Pas encore de compte ?",
+    "signup": "S'inscrire"
+  },
+  "register": {
+    "title": "Créez votre entreprise",
+    "subtitle": "Commencez votre aventure aujourd'hui",
+    "company_name": "Nom de l'entreprise (Proposé)",
+    "activity": "Activité / Secteur",
+    "email": "Adresse Email",
+    "phone": "Numéro de téléphone",
+    "submit": "Démarrer l'inscription",
+    "have_account": "Déjà un compte ?",
+    "signin": "Se connecter"
+  },
+  "admin": {
+    "sidebar": {
+      "overview": "Tableau de bord",
+      "clients": "Clients",
+      "companies": "Entreprises",
+      "documents": "Documents",
+      "settings": "Paramètres"
+    },
+    "stats": {
+      "total_clients": "Clients totaux",
+      "companies_created": "Entreprises créées",
+      "pending": "Demandes en attente",
+      "revenue": "Revenus ce mois"
+    },
+    "charts": {
+      "monthly_revenue": "Revenus mensuels",
+      "recent_activity": "Activité récente",
+      "pending_apps": "Demandes en attente",
+      "see_all": "Voir tout"
+    },
+    "table": {
+      "client": "Client",
+      "company": "Entreprise",
+      "type": "Type",
+      "city": "Ville",
+      "status": "Statut",
+      "date": "Date",
+      "contact": "Contact",
+      "joined": "Inscrit le",
+      "actions": "Actions"
+    }
+  },
+  "user_dashboard": {
+    "sidebar": {
+      "overview": "Tableau de bord",
+      "companies": "Mes entreprises",
+      "documents": "Documents",
+      "messages": "Messages",
+      "settings": "Paramètres"
+    },
+    "stats": {
+      "companies": "Entreprises",
+      "revenue": "Chiffre d'affaires",
+      "days_left": "Jours avant échéance"
+    },
+    "companies": {
+      "title": "Mes entreprises",
+      "new": "Nouvelle",
+      "active": "Active",
+      "pending": "En cours",
+      "details": "Voir les détails",
+      "accounting": "Comptabilité"
+    },
+    "quick_actions": {
+      "title": "Actions rapides",
+      "upload": "Uploader un doc",
+      "contact": "Contacter",
+      "download": "Télécharger",
+      "new_company": "Nouvelle société"
+    }
+  }
+}
